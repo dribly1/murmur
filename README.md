@@ -16,5 +16,8 @@ Double-click a song to play it. Right-click adds it to the queue. Space plays or
 Linux: `rustup target add x86_64-pc-windows-gnu`, install `mingw-w64`, then `cargo build --release --target x86_64-pc-windows-gnu`.
 The `mock` feature points the app at a fake local server for testing. Don't ship builds that use it.
 
+## Sharing it with friends
+Everyone sets up their own copy: their own Spotify Premium, their own Soloist key and their own Client ID, using the steps on Murmur's first screen. Never share a key. Don't pass on `soloist.exe` either; Murmur downloads it from Spotify.
+
 ## Rules to know about
-Spotify's developer policy requires written permission for apps that replace its core experience, and it doesn't allow selling apps that stream. Keep this one personal.
+Murmur is an unofficial hobby project and isn't connected to Spotify. Spotify's developer policy requires written permission for apps that replace its core experience, and it doesn't allow selling apps that stream.
